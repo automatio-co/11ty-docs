@@ -1,0 +1,5 @@
+{
+	"npm": "eleventy-plugin-automatio",
+	"author": "automatio-co",
+	"description": "Shortcode for pictures of web pages: taken at build time with the Automatio API (needs a key, paid), kept as files and served from your own site."
+}
